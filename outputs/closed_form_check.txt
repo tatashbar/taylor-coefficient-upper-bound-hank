@@ -1,0 +1,7 @@
+### 17:26:57 python3 closed_form_check.py
+s_u=0.7401 Cu=0.7442 E_u=1.6651 denominator=1.2939
+kappa=0.0062: closed-form Phi(-1) = 181.661
+kappa=0.02: closed-form Phi(-1) = 55.625
+kappa=0.05: closed-form Phi(-1) = 21.650
+kappa=0.1: closed-form Phi(-1) = 10.325
+### exit 0 17:27:18

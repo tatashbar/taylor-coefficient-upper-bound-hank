@@ -1,0 +1,5 @@
+### 17:50:54 python3 edge_scan.py 7 200 5.6 0.5,0.1 500
+nS=7 nA=200 B=5.6 beta=0.9822 T=500
+kappa=0.5: upper edge between 32.508 and 32.520; smin at 1.02 = 7.2e-02, at 0.98 = 4.4e-07
+kappa=0.1: upper edge between 165.263 and 165.322; smin at 1.02 = 8.6e-02, at 0.98 = 3.2e-06
+### exit 0 17:56:38

@@ -1,0 +1,7 @@
+B=1.6651 R=1.0025 beta=0.9800 eis=1 C_u=0.7442 s_u=0.7401
+fixed taxes and debt:   a_r(1)=243.804  a_r(-1)=-0.6455  wind(a_r/(1-beta/z))=1
+debt rule of AMRS 2025: bracket(1)=242.700  bracket(-1)=0.3994  Euler-saver formula for bracket(-1)=0.4009  wind(bracket/(1-beta/z))=0
+kappa=0.0062: winding number of the symbol, fixed taxes / debt rule, by phi: 0.9:-1/-1 1.1:0/0 1.275:0/0 1.5:0/0 3:0/0 10:0/0 30:0/0 100:0/0 1000:1/0
+kappa=0.05: winding number of the symbol, fixed taxes / debt rule, by phi: 0.9:-1/-1 1.1:0/0 1.275:0/0 1.5:0/0 3:0/0 10:0/0 30:1/0 100:1/0 1000:1/0
+kappa=0.1: winding number of the symbol, fixed taxes / debt rule, by phi: 0.9:-1/-1 1.1:0/0 1.275:0/0 1.5:0/0 3:0/0 10:0/0 30:1/0 100:1/0 1000:1/0
+kappa=0.5: winding number of the symbol, fixed taxes / debt rule, by phi: 0.9:-1/-1 1.1:0/0 1.275:0/0 1.5:1/0 3:1/0 10:1/0 30:1/0 100:1/0 1000:1/0

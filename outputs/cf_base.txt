@@ -1,0 +1,6 @@
+### 17:38:09 python3 two_asset_cf.py base
+mode=base T=1600 L=750
+  finite T=300 smallest singular values: 0.9:1.3e-03 1.5:9.6e-02 5:1.9e-01 20:2.0e-01 100:1.6e-01 1000:1.5e-01
+  finite T=600 smallest singular values: 0.9:3.0e-05 1.5:9.5e-02 5:1.9e-01 20:2.0e-01 100:1.6e-01 1000:1.5e-01
+  D1(1)=-7.6579e+03 D1(-1)=-8.5204e-02 wind(D1)=0.00  Phi(1)=1.0039 Phi(-1)=-39.483
+### exit 0 17:43:15

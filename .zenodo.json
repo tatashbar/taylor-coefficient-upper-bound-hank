@@ -1,0 +1,52 @@
+{
+  "title": "Too hawkish to exist: an upper bound on the Taylor coefficient in HANK models",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Atashbar, Tohid",
+      "orcid": "0009-0006-9907-2777"
+    }
+  ],
+  "description": "<p>In heterogeneous-agent New Keynesian (HANK) models the Taylor principle is a lower bound on the inflation coefficient of the policy rule. An upper bound can also exist. Because the coefficient enters the linearized model in one place, the determinant of the model's symbol is affine in it, so aggressive rules inherit the determinacy properties of strict inflation targeting. A sign test at the two-period frequency shows when an upper bound exists. In a model of unconstrained savers and hand-to-mouth households it exists when savers' net interest exposure exceeds half their substitution effect. A standard one-asset model has such a bound, about 30 at a Phillips-curve slope of 0.5, and above it no bounded equilibrium exists. In a standard two-asset model the revaluation of equity removes the bound.</p><p><strong>Status.</strong> The statements and proofs were derived again in a separate AI-assisted reading, which found no error in a formula; assumptions are now stated in full and wording that claimed more than is proved was narrowed. Every number was recomputed in a second, separate run of the programs, with longer truncations where convergence was in doubt. Limits: the analysis is local and uses the winding-number criterion of Auclert, Rognlie and Straub as given; the condition on savers' interest exposure is proved without income risk and with fixed hours, and is otherwise an approximation checked numerically; the revaluation result covers a claim with a fixed payout priced by arbitrage; the numbers are for example models of the sequence-jacobian toolkit at their default calibrations, and at realistic Phillips-curve slopes the bound lies far above estimated rules.</p><p><strong>How this work was carried out.</strong> This work was carried out by the author with the use of Claude (Anthropic) inside his own AI modeling tool, Economic Modeling Studio (\"The Studio\"), https://github.com/tatashbar/Economic-Modeling-Studio, under the author's direction and step-by-step guidance. The author chose the problem, directed the work at each stage, decided which results to pursue and set the standards of verification. Under that direction the AI system was used to derive and check the proofs, to write the programs, to run the computations and to draft the text. The author is responsible for the content and for any errors. The results have not yet been peer reviewed.</p><p>The views expressed are those of the author and do not necessarily represent the views of the IMF, its Executive Board, or IMF management.</p><p>Licence: paper and saved outputs CC BY 4.0; programs MIT.</p>",
+  "keywords": [
+    "determinacy",
+    "Taylor principle",
+    "heterogeneous agents",
+    "HANK",
+    "sequence space",
+    "winding number",
+    "monetary policy rules"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.3982/ECTA17434",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1257/aer.20160137",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1093/restud/rdae066",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/S0304-3932(02)00144-7",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.jet.2007.07.008",
+      "relation": "cites",
+      "scheme": "doi"
+    }
+  ],
+  "access_right": "open",
+  "language": "eng",
+  "license": "cc-by-4.0",
+  "version": "1.0"
+}

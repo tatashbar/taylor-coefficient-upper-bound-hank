@@ -1,0 +1,20 @@
+### 18:08:23 python3 freq_pi.py
+eis= 0.25 beta=0.9700 A= 19.959 C=1.050 Cu=1.050 share_uncon=1.00 a_r(-1)=  -9.830 formula=  -9.902 a_r(1)=    917.3 wind(a_r)=1 a_Y(-1)=0.502
+eis= 0.25 beta=0.9800 A= 31.525 C=1.079 Cu=1.079 share_uncon=1.00 a_r(-1)= -15.099 formula= -15.676 a_r(1)=   2043.5 wind(a_r)=1 a_Y(-1)=0.512
+eis= 0.25 beta=0.9900 A= 65.127 C=1.163 Cu=1.163 share_uncon=1.00 a_r(-1)= -26.462 formula= -32.450 a_r(1)=   6776.3 wind(a_r)=1 a_Y(-1)=0.555
+eis=  0.5 beta=0.9700 A=  4.739 C=1.012 Cu=0.953 share_uncon=0.83 a_r(-1)=  -2.248 formula=  -2.248 a_r(1)=    305.2 wind(a_r)=1 a_Y(-1)=0.470
+eis=  0.5 beta=0.9800 A=  9.636 C=1.024 Cu=1.013 share_uncon=0.95 a_r(-1)=  -4.678 formula=  -4.686 a_r(1)=    785.4 wind(a_r)=1 a_Y(-1)=0.494
+eis=  0.5 beta=0.9900 A= 25.664 C=1.064 Cu=1.060 share_uncon=0.98 a_r(-1)= -11.902 formula= -12.684 a_r(1)=   3580.9 wind(a_r)=1 a_Y(-1)=0.509
+eis=    1 beta=0.9700 A=  0.363 C=1.001 Cu=0.643 share_uncon=0.37 a_r(-1)=  -0.020 formula=  -0.021 a_r(1)=     54.8 wind(a_r)=1 a_Y(-1)=0.324
+eis=    1 beta=0.9800 A=  1.665 C=1.004 Cu=0.744 share_uncon=0.51 a_r(-1)=  -0.646 formula=  -0.646 a_r(1)=    243.8 wind(a_r)=1 a_Y(-1)=0.371
+eis=    1 beta=0.9900 A=  8.504 C=1.021 Cu=0.966 share_uncon=0.84 a_r(-1)=  -3.988 formula=  -4.006 a_r(1)=   1654.1 wind(a_r)=1 a_Y(-1)=0.472
+eis=    2 beta=0.9700 A=  0.000 C=1.000 Cu=0.000 share_uncon=0.00 a_r(-1)=   0.000 formula=   0.000 a_r(1)=      0.0 wind(a_r)=-0 a_Y(-1)=0.000
+eis=    2 beta=0.9800 A=  0.042 C=1.000 Cu=0.305 share_uncon=0.11 a_r(-1)=   0.134 formula=   0.131 a_r(1)=     18.4 wind(a_r)=-0 a_Y(-1)=0.155
+eis=    2 beta=0.9900 A=  1.757 C=1.004 Cu=0.730 share_uncon=0.49 a_r(-1)=  -0.512 formula=  -0.514 a_r(1)=    595.4 wind(a_r)=1 a_Y(-1)=0.364
+eis=    4 beta=0.9700 A=  0.000 C=1.000 Cu=0.000 share_uncon=0.00 a_r(-1)=   0.000 formula=   0.000 a_r(1)=      0.0 wind(a_r)=0 a_Y(-1)=0.000
+eis=    4 beta=0.9800 A=  0.000 C=1.000 Cu=0.000 share_uncon=0.00 a_r(-1)=   0.000 formula=   0.000 a_r(1)=      0.0 wind(a_r)=-0 a_Y(-1)=0.000
+eis=    4 beta=0.9900 A=  0.081 C=1.000 Cu=0.320 share_uncon=0.13 a_r(-1)=   0.284 formula=   0.278 a_r(1)=     72.5 wind(a_r)=-0 a_Y(-1)=0.162
+eis=    8 beta=0.9700 A=  0.000 C=1.000 Cu=0.000 share_uncon=0.00 a_r(-1)=   0.000 formula=   0.000 a_r(1)=      0.0 wind(a_r)=0 a_Y(-1)=0.000
+eis=    8 beta=0.9800 A=  0.000 C=1.000 Cu=0.000 share_uncon=0.00 a_r(-1)=   0.000 formula=   0.000 a_r(1)=      0.0 wind(a_r)=0 a_Y(-1)=0.000
+eis=    8 beta=0.9900 A=  0.000 C=1.000 Cu=0.000 share_uncon=0.00 a_r(-1)=   0.000 formula=   0.000 a_r(1)=      0.0 wind(a_r)=-0 a_Y(-1)=0.000
+### exit 0 18:09:38

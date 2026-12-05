@@ -1,0 +1,285 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+% Latin Modern is used when it is installed; the paper also builds without it.
+\IfFileExists{lmodern.sty}{\usepackage{lmodern}}{}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{proposition}{Proposition}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\theoremstyle{definition}
+\newtheorem*{assumption}{Assumption A}
+
+\emergencystretch=2em
+\DeclareMathOperator{\wind}{wind}
+
+\hypersetup{pdfauthor={Tohid Atashbar},
+  pdftitle={Too hawkish to exist: an upper bound on the Taylor coefficient in HANK models}}
+
+\title{Too hawkish to exist:\\ an upper bound on the Taylor coefficient in HANK models}
+\author{Tohid Atashbar\thanks{The views expressed in this paper are those of the author and do not necessarily
+represent the views of the IMF, its Executive Board, or IMF management.}}
+\date{Version v1.0, 5 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent In heterogeneous-agent New Keynesian (HANK) models the Taylor principle is a lower bound on the inflation coefficient $\phi$ of the policy rule. An upper bound can also exist. Because $\phi$ enters the linearized model in one place, the determinant of the model's symbol is affine in $\phi$, so aggressive rules inherit the determinacy properties of strict inflation targeting. A sign test at the two-period frequency shows when an upper bound exists. In a model of unconstrained savers and hand-to-mouth households it exists when savers' net interest exposure exceeds half their substitution effect. A standard one-asset model has such a bound, about $30$ at a Phillips-curve slope of $0.5$, and above it no bounded equilibrium exists. In a standard two-asset model the revaluation of equity removes the bound.
+\end{abstract}
+
+\noindent\textbf{Keywords:} determinacy; Taylor principle; heterogeneous agents; sequence space; winding number.
+
+\noindent\textbf{JEL codes:} C62, E12, E21, E43, E52.
+
+\section{Introduction}
+
+Auclert, Rognlie and Straub \cite{ars2023}, hereafter ARS, check the determinacy of heterogeneous-agent models in the sequence space through the winding number of the determinant of the symbol of the Jacobian. For a HANK model with a Taylor rule $i_t = r^* + \phi\pi_t$, this delivers a lower bound on $\phi$, their formula (28), which lies slightly below one. Describing their numerical map of determinacy, ARS add that, as in the textbook three-equation model, ``greater Taylor rule coefficients make determinacy unambiguously more likely'', while noting that they ``cannot show that the formula (28) is always the correct Taylor principle''. The revised version \cite{amrs2025} and the analytical framework of Bilbiie \cite{bilbiie2025} also characterize the lower bound.
+
+This paper shows that the lower bound need not be the whole story. First, because $\phi$ enters the linearized model in a single column or row, the determinant symbol is affine in $\phi$, $D(z;\phi) = D_0(z) + \phi D_1(z)$, and $D_1$ is the symbol of the economy under strict inflation targeting. Every sufficiently aggressive rule inherits the winding number of that economy. Second, when $D_1$ has opposite signs at frequencies $0$ and $\pi$, its winding number is odd, hence not zero, so the set of determinate coefficients is bounded above. Third, in the canonical HANK model the sign at frequency $\pi$ is the sign of the response of asset demand to a real rate that alternates every period, and for unconstrained savers and hand-to-mouth households that sign is negative exactly when savers' net interest exposure exceeds half their substitution effect.
+
+The one-asset HANK model of the sequence-space toolkit \cite{abrs2021} fails the test: above $\phi \approx 30$ at a Phillips-curve slope of $0.5$, no bounded equilibrium exists. The representative-agent and two-asset models pass it. A claim priced by arbitrage, such as equity, carries no net exposure at frequency $\pi$, and this revaluation is the main reason why the two-asset model stays determinate.
+
+At realistic Phillips-curve slopes the bound lies far above estimated rules, so the result is about theory and about the use of large coefficients as a stand-in for strict inflation targeting in computations, not about policy. It is a statement about existence and uniqueness of bounded equilibria near the steady state.
+
+Three earlier results are close to this one. First, the revised version \cite{amrs2025} notes that only the factor $(\phi-z^{-1})\kappa$ of its symbol changes with $\phi$ and $\kappa$, and uses this to speed up the computation; and it reports (footnote 29) that the winding number of the remaining factor is zero in its model, and uses this for the limit $\kappa\to\infty$. That factor is, up to $\kappa$, the $D_1$ of the present paper, so by Proposition~\ref{prop:rouche} that model has no upper bound. It differs from the model of ARS in its fiscal rule: taxes keep debt inclusive of interest constant, whereas in ARS taxes and debt do not respond to the real rate. Corollary~\ref{cor:debtrule} shows why this difference decides the matter. Second, in representative-agent models upper bounds arise with forward-looking and lagged-data rules \cite{bm2002}, and there too they come from a root at $-1$, the two-period frequency; the rule here is contemporaneous, and its representative-agent counterpart has no upper bound. With rule-of-thumb consumers, Gal\'i, L\'opez-Salido and Vall\'es \cite{glv2004} find a higher lower bound for the contemporaneous rule and an upper bound for the forward-looking one. Third, in his two-agent model with limited asset-market participation, Bilbiie \cite{bilbiie2008} shows that when hand-to-mouth households are numerous enough to invert the slope of the IS curve ($\delta<0$ in his notation), a forward-looking rule must be passive, $\phi<1$ (the inverted Taylor principle; see also \cite{bs2013}), and that with a contemporaneous rule the determinate set consists of a range of passive coefficients and of all coefficients above $\max\{1,\,-2\delta(1+\beta)/\kappa-1\}$. In his standard case ($\delta>0$) the forward-looking rule has the upper bound $1+2\delta(1+\beta)/\kappa$ and the contemporaneous rule has none. These boundaries also sit at the two-period frequency, but with a contemporaneous rule every sufficiently large coefficient is determinate in that model, so it has no upper bound of the kind studied here. The analytical framework \cite{bilbiie2025} sets the inverted region aside.
+
+The result also differs from two recent ones. Acharya and Benhabib \cite{ab2024} find multiple equilibria for any finite $\phi$ under countercyclical income risk, a global mechanism in a continuous-time model. Rachel and Ravn \cite{rr2025} find, for non-oscillatory equilibria, that aggressive rules can lose a stable equilibrium unless fiscal policy stabilizes debt strongly enough; here real debt is constant, so the bound does not run through fiscal backing. We did not find an earlier statement of an upper bound above the Taylor principle for a contemporaneous rule in a heterogeneous-agent model, of the affine argument, or of the sign test at the two-period frequency.
+
+\section{Setting}\label{sec:setting}
+
+We follow ARS. Linearize around a zero-inflation steady state, stack the unknown and target sequences, and let $\mathbf{H}(z) = \sum_k H_k z^k$ be the matrix symbol of the quasi-Toeplitz sequence-space Jacobian on the unit circle, where $H_k$ is the response of the targets at date $t+k$ to the unknowns at date $t$, far from the initial date. Let $D(z) = \det \mathbf{H}(z)$. The symbols are assumed continuous on the circle, with real coefficients. The winding-number criterion of ARS and \cite{amrs2025}, which goes back to Onatski \cite{onatski2006} and is used here and not proved again, is: if $D \neq 0$ on $|z|=1$, the equilibrium is locally unique if and only if $\wind D = 0$; it is indeterminate if $\wind D < 0$; and for generic shocks no bounded equilibrium exists if $\wind D > 0$. We call $\phi$ \emph{determinate} when $D(\cdot;\phi)\neq0$ on the circle and $\wind D(\cdot;\phi)=0$.
+
+\begin{assumption}
+The policy rule enters the linearized system only through the policy rate, so $\phi$ multiplies one column of the Jacobian (when inflation is an unknown) or one row (when a Fisher equation is a target).
+\end{assumption}
+
+\section{Results}
+
+\begin{lemma}[Affine determinant]\label{lem:affine}
+Under Assumption A, $D(z;\phi) = D_0(z) + \phi D_1(z)$, with $D_0$ and $D_1$ independent of $\phi$. $D_0$ is the determinant symbol under a pegged policy rate ($\phi=0$). $D_1$ is the determinant symbol of the system in which the rule is replaced by $\pi \equiv 0$ and the policy rate is a free unknown: strict inflation targeting.
+\end{lemma}
+\begin{proof}
+A determinant is linear in each column and in each row. In the column case the inflation column of $\mathbf H$ is $h_\pi + \phi h_i$, where $h_i$ is the column of responses to the policy rate. So $D_1$ is the determinant with the inflation column replaced by $h_i$, which is the system with $i$ free and $\pi$ fixed at zero. In the row case the Fisher equation is replaced by the target $\pi = 0$ in the same way.
+\end{proof}
+
+\begin{proposition}[Aggressive rules inherit the limit economy]\label{prop:rouche}
+Suppose $D_1 \neq 0$ on $|z|=1$ and let $\bar\phi = \max_{|z|=1} |D_0(z)/D_1(z)|$. Then for every real $\phi$ with $|\phi| > \bar\phi$, $D(\cdot;\phi)\neq0$ on the circle and $\wind D(\cdot;\phi) = \wind D_1$. Hence all sufficiently large $\phi$ are determinate if and only if $\wind D_1=0$, that is, if and only if strict inflation targeting is determinate. If $\wind D_1 > 0$, no bounded equilibrium exists for $\phi > \bar\phi$; if $\wind D_1 < 0$, equilibria are indeterminate for $\phi > \bar\phi$.
+\end{proposition}
+\begin{proof}
+On the circle, $D = \phi D_1\,(1 + D_0/(\phi D_1))$ and $|D_0/(\phi D_1)| < 1$. The second factor therefore stays in the open disc of radius one around the point $1$, which does not contain the origin, so it does not vanish and its winding number is zero. Winding numbers of products add, and the constant $\phi$ does not wind. This is the argument behind Rouch\'e's theorem; it needs only that the symbols are continuous.
+\end{proof}
+
+\begin{proposition}[Sign test]\label{prop:sign}
+Suppose $D_1\neq0$ on $|z|=1$. If $D_1(1) D_1(-1) < 0$, then $\wind D_1$ is odd. It is then not zero, so by Proposition~\ref{prop:rouche} no $\phi>\bar\phi$ is determinate: the determinate set is bounded above. If $D_1(1) D_1(-1) > 0$, $\wind D_1$ is even.
+\end{proposition}
+\begin{proof}
+Real coefficients give $D_1(\bar z) = \overline{D_1(z)}$, so the winding number equals the change in $\arg D_1(e^{i\omega})$ as $\omega$ runs from $0$ to $\pi$, divided by $\pi$. With real values of opposite sign at the two ends, that change is an odd multiple of $\pi$; with real values of the same sign it is an even multiple.
+\end{proof}
+
+The test uses only the product $D_1(1)D_1(-1)$, which does not depend on the order in which unknowns and targets are stacked or on their signs.
+
+\begin{proposition}[Where the bounds lie]\label{prop:where}
+Suppose $D_1\neq0$ on $|z|=1$ and let $\Phi(z) \equiv -D_0(z)/D_1(z)$.
+\begin{enumerate}
+\item For real $\phi$, $D(\cdot;\phi)$ vanishes somewhere on the circle exactly when $\phi=\Phi(z)$ for some $|z|=1$ at which $\Phi(z)$ is real. These values always include $\Phi(1)$ and $\Phi(-1)$. On an interval of real $\phi$ that contains no such value, $\wind D(\cdot;\phi)$ is constant.
+\item Where it is defined, $\wind D(\cdot;\phi)$ is even exactly when $D_1(1)D_1(-1)\,(\phi-\Phi(1))\,(\phi-\Phi(-1))>0$. So its parity changes when $\phi$ crosses $\Phi(1)$ or $\Phi(-1)$, and neither value lies inside an interval of determinate coefficients.
+\item If $\Phi(1) < \Phi(-1)$, no other real value of $\Phi$ lies between them, and $\wind D = 0$ at one $\phi$ between them, then every $\phi$ in $(\Phi(1), \Phi(-1))$ is determinate, and this interval cannot be extended at either end.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(1) $D(z;\phi)=D_1(z)(\phi-\Phi(z))$, and the winding number is locally constant in $\phi$ as long as $D$ does not vanish on the circle. $\Phi(\pm1)$ are real because the coefficients are real. (2) $D(\pm1;\phi)=D_1(\pm1)(\phi-\Phi(\pm1))$; apply the argument of Proposition~\ref{prop:sign} to $D(\cdot;\phi)$. (3) By (1) the winding number is zero on the whole interval. By (2) it is odd, hence not zero, just outside either end wherever it is defined.
+\end{proof}
+
+\begin{corollary}[Canonical model]\label{cor:canonical}
+In the canonical model of ARS, in which taxes and debt do not respond to the real rate, with asset-demand symbols $a_Y$ and $a_r$ for after-tax income and for the real rate, Phillips-curve slope $\kappa$ and discount factor $\beta$, the symbol is
+\[
+a(z) = a_Y(z) + \kappa\, a_r(z)\,\frac{\phi - z^{-1}}{1 - \beta z^{-1}}.
+\]
+Hence $D_1(z) = \kappa a_r(z)/(1 - \beta z^{-1})$, $\Phi(1) = 1 - (1-\beta) a_Y(1)/(\kappa a_r(1))$ is the ARS threshold, and
+\begin{equation}\label{eq:edge}
+\Phi(-1) = -1 - \frac{(1+\beta)\, a_Y(-1)}{\kappa\, a_r(-1)}.
+\end{equation}
+If $a_r\neq0$ on the circle and $a_r(1) > 0$, the determinate set is bounded above whenever $a_r(-1) < 0$. Under the conditions of Proposition~\ref{prop:where}(3) the upper bound equals \eqref{eq:edge}. Since $a_Y$ and $a_r$ do not depend on $\kappa$, $\Phi(-1)+1$ is proportional to $1/\kappa$.
+\end{corollary}
+\begin{proof}
+With the rule, the real rate is $r_t=\phi\pi_t-\pi_{t+1}$, and the Phillips curve gives $\pi_t=\kappa\sum_{j\ge0}\beta^jY_{t+j}$. In symbols these are the factors $\phi-z^{-1}$ and $\kappa/(1-\beta z^{-1})$. The formulas for $\Phi(\pm1)$ follow from $\Phi=-D_0/D_1$ with $D_0=a_Y-\kappa a_r z^{-1}/(1-\beta z^{-1})$. The sign statement is Proposition~\ref{prop:sign}, since $D_1(1)=\kappa a_r(1)/(1-\beta)$ and $D_1(-1)=\kappa a_r(-1)/(1+\beta)$.
+\end{proof}
+
+Here $a_r(-1) = \sum_k (-1)^k\, \partial A_{t+k}/\partial r_t$ is the response of asset demand to a real rate that alternates every period.
+
+\begin{proposition}[Budget identity at frequency $\pi$]\label{prop:budget}
+Let households' aggregate linearized budget be $dA_t = R\, dA_{t-1} + E\, dr_{t-1} + dY^h_t - dC_t$, where $R$ is the gross real rate, $r_t$ is the real rate from $t$ to $t+1$, $E$ is net interest exposure (assets minus the base of taxes indexed to the rate) and $Y^h$ is non-interest income. Suppose the responses of $A$, $C$ and $Y^h$ to the real rate are absolutely summable, with symbols $a_r$, $c_r$ and $y_r$. Then
+\[
+a_r(-1) = -\frac{E + c_r(-1) - y_r(-1)}{1+R}.
+\]
+\end{proposition}
+\begin{proof}
+A one-period lag multiplies a symbol by $z$, so the budget gives $a_r(z)\,(1-Rz)=E z+y_r(z)-c_r(z)$ on the circle. Set $z=-1$. Equivalently, along $dr_t = (-1)^t$ each response is $(-1)^t$ times its symbol at $-1$; substitute into the budget and solve.
+\end{proof}
+
+\begin{proposition}[Euler savers and hand-to-mouth households]\label{prop:euler}
+Suppose unconstrained households are Euler savers with elasticity of intertemporal substitution $\sigma$, no income risk and fixed hours, and constrained households hold no assets and consume their income. Let $C_u$ be savers' consumption, $E_u$ their net interest exposure and $s_u$ their share of non-interest income, and let $a_r(-1)$ and $a_Y(-1)$ denote the amplitudes of asset demand along the bounded path on which the real rate, respectively aggregate income, alternates every period. Then $a_r(-1) = (\sigma C_u/(2R) - E_u)/(1+R)$ and $a_Y(-1) = s_u/(1+R)$. If also $a_r(1)>0$, the sign test of Corollary~\ref{cor:canonical} detects an upper bound exactly when $E_u > \sigma C_u/(2R)$, and
+\begin{equation}\label{eq:closed}
+\Phi(-1) = -1 + \frac{(1+\beta)\, s_u}{\kappa\,\big(E_u - \sigma C_u/(2R)\big)}.
+\end{equation}
+\end{proposition}
+\begin{proof}
+The linearized Euler equation of saver $i$, $dc_{i,t+1} - dc_{i,t} = \sigma c_i\, dr_t / R$, implies that along the alternating path the saver's consumption alternates with amplitude $-\sigma c_i/(2R)$, and that it does not respond to alternating income. The budget identity of Proposition~\ref{prop:budget}, applied to each saver along the alternating path, gives the amplitude of its assets, $(\sigma c_i/(2R)-E_i)/(1+R)$ for the rate and its income share divided by $1+R$ for income. Constrained households hold no assets. Summing gives the two amplitudes, and \eqref{eq:closed} follows from \eqref{eq:edge}.
+\end{proof}
+
+For such savers the response to a change at a single date does not die out, so the two amplitudes are defined along the alternating path and not as sums of a Jacobian column. With income risk the responses decay and the symbols exist; Proposition~\ref{prop:euler} is then an approximation, which Section~\ref{sec:numbers} compares with computed values.
+
+In words, the income effect of interest exposure must exceed half the substitution effect. If the rate-indexed taxes fall on asset holders in proportion to their holdings, $E_u = 0$ and the sign test detects no bound, as in the representative-agent model; when constrained households pay part of the rate-indexed tax, $E_u > 0$.
+
+\begin{corollary}[Debt held constant inclusive of interest]\label{cor:debtrule}
+Suppose, as in \cite{amrs2025}, that taxes keep debt inclusive of interest, $(1+r_t)B_t$, constant. Then
+\[
+D_1(z)=\kappa\,\frac{a_r(z)+R^{-1}B\,(1-a_Y(z))}{1-\beta z^{-1}} .
+\]
+Under the assumptions of Proposition~\ref{prop:euler}, with savers holding all the debt, the numerator at $z=-1$ equals
+\[
+\frac{\sigma C_u/2+B\,(1-s_u)}{R\,(1+R)}>0 .
+\]
+So if the numerator is also positive at $z=1$, the sign test detects no upper bound.
+\end{corollary}
+\begin{proof}
+The symbol is equation (27) of \cite{amrs2025}: the rule gives $dB_t=-R^{-1}B\,dr_t$ and $dT_t=-dB_t$, and asset-market clearing then reads $a_Y\,dY+[a_r+R^{-1}B(1-a_Y)]\,dr=0$. At $z=-1$, Proposition~\ref{prop:euler} with $E_u=B$ gives $a_r(-1)=(\sigma C_u/(2R)-B)/(1+R)$ and $a_Y(-1)=s_u/(1+R)$; add the terms.
+\end{proof}
+
+Debt whose value inclusive of interest is constant behaves like the claim of Proposition~\ref{prop:reval} below: its supply at market value moves against the rate, and this more than offsets savers' exposure.
+
+\begin{proposition}[Revaluation]\label{prop:reval}
+Suppose households also hold a claim in fixed supply with a fixed payout $d$, priced by $S_t = (d + S_{t+1})/(1 + r_t)$, and the asset-market target is $A_t - B - S_t$, where $A$ and $E$ count the claim at market value. Then, under the summability condition of Proposition~\ref{prop:budget}, the response of the target to the alternating rate is $-(E - S + c_r(-1) - y_r(-1))/(1+R)$.
+\end{proposition}
+\begin{proof}
+On a perfect-foresight path the realized return on the claim from $t-1$ to $t$ equals $r_{t-1}$, so Proposition~\ref{prop:budget} applies with the claim inside $E$; the revaluation at the initial date is a boundary term outside the symbol. Linearizing the price gives $dS_t = (dS_{t+1} - S\, dr_t)/R$, so along the alternating path $S$ alternates with amplitude $-S/(1+R)$. Subtracting it from $a_r(-1)$ cancels the claim's term in $-E/(1+R)$.
+\end{proof}
+
+In a period in which the rate is high, wealth holders earned little in the period before, so their wealth is lower; but the market value of the equity that they must hold is lower by the same amount. Bonds in fixed real supply have no such offset. The result echoes the unhedged interest-rate exposure of Auclert \cite{auclert2019}.
+
+\begin{corollary}\label{cor:zero}
+If rate-indexed taxes equal the interest bill on government debt $B$ and all other wealth is a claim priced by arbitrage as in Proposition~\ref{prop:reval}, then $E - S = 0$ at any level of debt. Whether an upper bound appears then depends on how exposure is spread across households and on the responses of consumption and hours, not on the level of debt.
+\end{corollary}
+\begin{proof}
+Wealth is $S + B$ and the rate-indexed tax is $B\, dr$, so $E = S + B - B = S$.
+\end{proof}
+
+\section{Quantitative illustration}\label{sec:numbers}
+
+All models are example models of the sequence-space toolkit of \cite{abrs2021} (the package \texttt{sequence-jacobian}, version 1.0.0) at their default calibrations, unless stated. A symbol is built from the middle column of Jacobians computed with horizon $T$, keeping $L$ leads and lags, and is evaluated at $2{,}001$ frequencies between $0$ and $\pi$; $T = 1{,}600$ and $L=750$ unless stated. $D_0$ and $D_1$ are built from $\phi=1.5$ and $\phi=2.5$; the determinant computed at $\phi=40$ then agrees with $D_0+40D_1$ to a relative error of about $4\times10^{-15}$. A second test does not use the symbol: the smallest singular value of the stacked Jacobian at a finite horizon, which stays away from zero as the horizon grows when the equilibrium is determinate and is close to zero otherwise.
+
+\begin{table}[h]
+\centering
+\caption{The sign test across models. $\kappa$ is the slope of the Phillips curve ($\kappa_p=\kappa_w$ in the two-asset model).}\label{tab:sign}
+\begin{tabular}{lrrrrrl}
+\toprule
+Model & $D_1(1)$ & $D_1(-1)$ & $\wind D_1$ & $\Phi(1)$ & $\Phi(-1)$ & Upper bound \\
+\midrule
+Representative agent, $\kappa=0.5$ & $0.995$ & $0.995$ & $0$ & $1.005$ & $-5.82$ & none \\
+One-asset HANK, $\kappa=0.5$ & $-309$ & $0.0142$ & $+1$ & $1.005$ & $29.2$ & $29.2$ \\
+One-asset HANK, $\kappa=0.1$ & $-61.9$ & $0.00284$ & $+1$ & $1.005$ & $150.1$ & $150.1$ \\
+Two-asset HANK, $\kappa=0.1$ & $-7{,}658$ & $-0.0852$ & $0$ & $1.004$ & $-39.5$ & none \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:sign} gives the test. The lower bound $\Phi(1)$ lies just above one in these models, not just below, because their real rate is $r_t=(1+i_{t-1})/(1+\pi_t)-1$, whose linearization multiplies inflation by $1+r^*$.
+
+In the representative-agent model $\Phi$ is real only at $z=\pm1$ and $\max|\Phi|=5.82$, so by Propositions~\ref{prop:rouche} and~\ref{prop:where} every $\phi>1.005$ is determinate. The finite-horizon test agrees: at horizon $500$ the smallest singular value is between $0.045$ and $0.48$ for coefficients from $1.05$ to $400$.
+
+In the one-asset model with $\kappa=0.5$, $D_1(1)D_1(-1)<0$ and $\wind D_1=+1$. $\Phi$ is real at $\Phi(1)=1.005$, at $\Phi(-1)=29.2$ and at one interior frequency, where it equals $-6.4$, and $\max|\Phi|=29.2$. The winding number of $D$ is $-1$ at $\phi=0.9$, $0$ at $\phi=1.5$, $15.1$, $20$, $24$, $27$, $28$ and $29$, and $+1$ at $\phi=30$ and at every larger value tried, up to $1{,}000$. So the determinate set is the interval $(1.005,\,29.2)$, and above it no bounded equilibrium exists. With $\kappa=0.1$ the bound is $150.1$: the winding number is $0$ at $\phi=150$ and $+1$ at $\phi=155$. In this model $D_1$ is proportional to $\kappa$, and the bound is about five times higher for a slope five times lower.
+
+The values at frequency $\pi$ are small alternating sums of Jacobian columns and need long truncations. With $T=600$ and $L=250$ the two bounds come out as $34.4$ and $177$. With $T=2{,}400$, $L=1{,}150$ and with $T=3{,}200$, $L=1{,}550$ the bound for $\kappa=0.5$ is $29.2108$, as with $T=1{,}600$, and with $T=3{,}200$ the bound for $\kappa=0.1$ is $150.07$, as with $T=1{,}600$. The finite-horizon test approaches these values from above: the coefficient at which the smallest singular value of the stacked Jacobian falls below $10^{-6}$ is $32.5$ at horizon $500$ and $31.1$ at horizon $800$ for $\kappa=0.5$, and $165.3$ at horizon $500$ and $158.8$ at horizon $800$ for $\kappa=0.1$.
+
+In the two-asset model $D_1(1)D_1(-1)>0$ and $\wind D_1=0$. All real values of $\Phi$ other than $\Phi(1)$ are negative, and $\max|\Phi|=39.5$, so by the truncated symbol every $\phi>1.004$ is determinate. The finite-horizon test agrees: the smallest singular value lies between $0.05$ and $0.21$ for coefficients from $1.02$ to $1{,}000$ at horizons from $200$ to $800$, and is stable across horizons. For this model the short truncation fails: with $T=600$ and $L=250$ the alternating sum has the wrong sign ($D_1(-1)=+0.17$) and the computed winding number is meaningless. With $T=2{,}400$ and $L=1{,}150$ the result is the same ($D_1(-1)=-0.089$, $\wind D_1=0$, $\max|\Phi|=38.0$).
+
+Proposition~\ref{prop:euler} is close to computed values beyond its assumptions. In the canonical household block (income risk, fixed hours, no tax that moves with the rate, so that $E_u$ is savers' assets), its $a_r(-1)$ is within 1\% of the computed value at moderate wealth ($-0.646$ against $-0.646$ with $\sigma=1$, $\beta=0.98$ and assets of $1.67$), and its sign changes where predicted ($+0.131$ against a computed $+0.134$ with $\sigma=2$ and assets of $0.04$); the gap grows with wealth and reaches about a fifth at the highest level tried (assets of $65$). In that block, with $\sigma=1$ and $\beta=0.98$, \eqref{eq:edge} with the computed symbols gives upper bounds of $1.275$ at $\kappa=0.5$, $10.38$ at $\kappa=0.1$, $21.8$ at $\kappa=0.05$ and $182$ at $\kappa=0.0062$, and the closed form \eqref{eq:closed} gives $10.33$ at $\kappa=0.1$. In a scan of the winding number at $\kappa=0.5$ on a grid of step $0.001$, the coefficients with winding number zero run from $1.000$ to $1.275$, and the winding number is $+1$ above. The stacked Jacobian at horizon $800$ agrees: at $\kappa=0.5$ it is regular at $\phi=1.2$ and singular at $\phi=2$, and at $\kappa=0.05$ it is regular at $\phi=1.5$ and singular at $\phi=30$. So, at this calibration, the canonical model with fixed taxes and debt has an upper bound at every slope tried.
+
+Under the fiscal rule of Corollary~\ref{cor:debtrule} the same block has none. The numerator of $D_1$ at $z=-1$ is $+0.399$, against $0.401$ from the corollary and against $a_r(-1)=-0.646$ with fixed taxes and debt; $\wind D_1=0$, as \cite{amrs2025} report for their calibration; and the winding number of the symbol is zero at every coefficient tried between $1.1$ and $1{,}000$, for slopes from $0.0062$ to $0.5$.
+
+Where hours respond, as in the toolkit one-asset model, Proposition~\ref{prop:euler} has the right sign but is about four times too large ($-0.128$ against $-0.030$); the budget identity of Proposition~\ref{prop:budget}, which includes the response of labor income, gives $-0.0306$ against a computed $-0.0303$.
+
+\begin{table}[h]
+\centering
+\caption{Why the two-asset model passes: counterfactuals that switch off one channel each ($\kappa_p=\kappa_w=0.1$). The last three columns give the smallest singular value of the stacked Jacobian at horizon $300$.}\label{tab:cf}
+\begin{tabular}{lrrrrrr}
+\toprule
+Case & $D_1(-1)$ & $\wind D_1$ & $\Phi(-1)$ & $\phi=1.5$ & $\phi=5$ & $\phi=20$ \\
+\midrule
+Baseline & $-0.085$ & $0$ & $-39.5$ & $0.096$ & $0.19$ & $0.20$ \\
+Equity value fixed & $+0.944$ & $+1$ & $2.48$ & $0.026$ & $3\times10^{-10}$ & $2.5\times10^{-10}$ \\
+Taxes fixed & $+0.193$ & $+1$ & $15.9$ & $0.20$ & $0.21$ & $3\times10^{-7}$ \\
+Both fixed & $+1.212$ & $+1$ & $1.71$ & $0.0059$ & $4\times10^{-10}$ & $2\times10^{-10}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+In the two-asset model, holding the value of equity at its steady state, with the illiquid account paying the short rate, creates an upper bound of $2.48$; holding taxes fixed creates one of $15.9$ (Table~\ref{tab:cf}). The shifts in $D_1(-1)$ are nearly additive ($1.03$ and $0.28$ against $1.30$ jointly), and about four fifths of the joint shift comes from revaluation, the channel of Proposition~\ref{prop:reval}. The singular values agree with the three bounds: each case is regular below its bound and singular above it. Above the bounds the smallest singular value is about $10^{-10}$ at horizon $300$ and $10^{-13}$ at horizon $600$ when equity's value is fixed, and $10^{-6}$ to $10^{-7}$ and $10^{-8}$ when only taxes are fixed. The counterfactuals are not equilibria of the original economy; they isolate channels.
+
+The escape was examined in $12$ recalibrations of the two-asset model, with government debt from $2.8$ to $11.2$ (equity from 80\% to 50\% of wealth) and liquid holdings from $1.04$ to $4.2$. In all of them the smallest singular value at horizon $300$ stays between $0.029$ and $0.24$ for coefficients from $1.5$ to $1{,}000$, so no upper bound appears up to $\phi=1{,}000$; for two of them horizons $600$ and $1{,}000$ give the same values. In eight of them the truncated symbol agrees ($D_1(-1)<0$, $\wind D_1=0$). In the other four, which have liquid holdings of $2.8$ or more, the alternating sum had not converged: for debt and liquid holdings both equal to $4.2$, $D_1(-1)$ is $0.28$, $0.069$ and $-0.004$ with $400$, $800$ and $1{,}100$ leads and lags. For these four the sign test is undecided, and the statement is only that no bound appears up to $\phi=1{,}000$. Calibrations in which most wealth is liquid bonds did not solve.
+
+\section{Conclusion}
+
+In HANK models the determinate set of Taylor coefficients can be a band and not a half-line. Its top is governed by strict inflation targeting, and a sign test at the two-period frequency tells whether it is bounded. Two extensions remain open: a proof of Proposition~\ref{prop:euler} with income risk and endogenous hours, and an extension of Proposition~\ref{prop:reval} to illiquid accounts with adjustment costs.
+
+\section{How this work was carried out}\label{sec:ai}
+
+This work was carried out by the author with the use of Claude (Anthropic) inside his own AI modeling tool,
+Economic Modeling Studio (``The Studio''), \url{https://github.com/tatashbar/Economic-Modeling-Studio}, under
+the author's direction and step-by-step guidance. The author chose the problem, directed the work at each
+stage, decided which results to pursue and set the standards of verification. Under that direction the AI
+system was used to derive and check the proofs, to write the programs, to run the computations and to draft
+the text. The author is responsible for the content and for any errors. The results have not yet been peer
+reviewed.
+
+Status of the claims. The statements and proofs of Section~3 were derived again in a separate AI-assisted
+reading. It found no error in a formula. It asked for assumptions to be stated in full and for wording that
+claimed more than is proved to be narrowed, and those changes are made in this version. Every number in the tables and in the text was recomputed in a second, separate run of the programs, with longer truncations where convergence was in doubt. The second run reproduced the first, except that two bounds that had been computed with too short a truncation were corrected. The programs were read line by line but were not rewritten independently.
+The following limits should be kept in mind. The winding-number criterion is that of ARS and is used, not
+proved again; the analysis is local, around the steady state. Proposition~\ref{prop:euler} is proved for savers
+without income risk and with fixed hours; with income risk it is an approximation that was checked only
+numerically, and with endogenous hours it has the right sign but the wrong size. Proposition~\ref{prop:reval}
+covers a claim with a fixed payout that is priced by arbitrage, not illiquid accounts with adjustment costs.
+The symbols are computed from truncated Jacobians, and the values at frequency $\pi$ are alternating sums that
+need long truncations; the bounds of the one-asset model were the same at three truncation lengths (Section~\ref{sec:numbers}), and they are specific to the default calibration and grids of the toolkit.
+For the recalibrated two-asset models with large liquid holdings the sign test is undecided, and the absence
+of a bound is established only up to $\phi=1{,}000$. The models are example models at their default
+calibrations, not estimated models.
+
+\begin{thebibliography}{99}
+\bibitem{ab2024} S. Acharya and J. Benhabib, Self-fulfilling fluctuations in HANK economies, \emph{American Economic Review} 116 (2026), 2542--2573.
+\bibitem{auclert2019} A. Auclert, Monetary policy and the redistribution channel, \emph{American Economic Review} 109 (2019), 2333--2367.
+\bibitem{abrs2021} A. Auclert, B. Bard\'oczy, M. Rognlie and L. Straub, Using the sequence-space Jacobian to solve and estimate heterogeneous-agent models, \emph{Econometrica} 89 (2021), 2375--2408.
+\bibitem{amrs2025} A. Auclert, E. Majic, M. Rognlie and L. Straub, Determinacy and large-scale solutions in the sequence space, working paper, December 2025.
+\bibitem{ars2023} A. Auclert, M. Rognlie and L. Straub, Determinacy and existence in the sequence space, working paper, June 2023.
+\bibitem{bilbiie2008} F. O. Bilbiie, Limited asset markets participation, monetary policy and (inverted) aggregate demand logic, \emph{Journal of Economic Theory} 140 (2008), 162--196.
+\bibitem{bilbiie2025} F. O. Bilbiie, Monetary policy and heterogeneity: an analytical framework, \emph{Review of Economic Studies} 92 (2025), 2398--2436.
+\bibitem{bs2013} F. O. Bilbiie and R. Straub, Asset market participation, monetary policy rules, and the Great Inflation, \emph{Review of Economics and Statistics} 95 (2013), 377--392.
+\bibitem{bm2002} J. Bullard and K. Mitra, Learning about monetary policy rules, \emph{Journal of Monetary Economics} 49 (2002), 1105--1129.
+\bibitem{glv2004} J. Gal\'i, J. D. L\'opez-Salido and J. Vall\'es, Rule-of-thumb consumers and the design of interest rate rules, \emph{Journal of Money, Credit and Banking} 36 (2004), 739--763.
+\bibitem{onatski2006} A. Onatski, Winding number criterion for existence and uniqueness of equilibrium in linear rational expectations models, \emph{Journal of Economic Dynamics and Control} 30 (2006), 323--345.
+\bibitem{rr2025} L. Rachel and M. O. Ravn, Brothers in arms: monetary-fiscal interactions without Ricardian equivalence, CEPR Discussion Paper 20445 (2025).
+\end{thebibliography}
+
+\appendix
+\refstepcounter{section}\label{app:replication}
+\section*{Annex~\thesection. Replication}
+
+The programs and their saved outputs are in the public repository
+\url{https://github.com/tatashbar/taylor-coefficient-upper-bound-hank}. They use Python with \texttt{sequence-jacobian} 1.0.0. The folder
+\texttt{code} holds:
+\begin{itemize}
+\item \texttt{affine.py}: $D_0$, $D_1$, winding numbers and $\Phi(\pm1)$ for the one-asset, two-asset and representative-agent models (Table~\ref{tab:sign}); \texttt{rank\_core.py} defines the representative-agent model.
+\item \texttt{taylor.py}, \texttt{freq\_pi.py}, \texttt{closed\_form\_check.py} and \texttt{full\_freq\_pi.py}: the canonical household block, Proposition~\ref{prop:euler} against computed values, the closed-form bound, and Proposition~\ref{prop:budget} in the toolkit one-asset model; \texttt{debt\_rule\_check.py}: the canonical household block under the fiscal rule of Corollary~\ref{cor:debtrule}.
+\item \texttt{two\_asset\_cf.py}: the counterfactuals of Table~\ref{tab:cf} (modes \texttt{base}, \texttt{float}, \texttt{notax}, \texttt{both}).
+\item \texttt{two\_asset\_grid.py} and \texttt{two\_asset\_scan.py}: finite-horizon singular values in the two-asset model.
+\item \texttt{two\_asset\_map.py}, \texttt{two\_asset\_check.py} and \texttt{ss\_try.py}: the recalibrations, the truncation and horizon checks, and the continuation used to find steady states.
+\item \texttt{edge\_scan.py}, \texttt{full\_wind.py}, \texttt{rank\_check2.py} and \texttt{tdecay.py}: finite-horizon checks of the one-asset and representative-agent models.
+\end{itemize}
+The file \texttt{outputs/README.md} lists the command and the output file behind each number.
+
+\end{document}

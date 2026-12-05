@@ -1,0 +1,17 @@
+### 17:28:50 env SWEEP=3,10,100,400,1000 python3 affine.py rank 0.5
+model=rank args=['0.5'] beta=0.9950
+  affine check rel err at phi=40: 4.9e-15
+  D1(1)=9.9502e-01  D1(-1)=9.9502e-01  wind(D1)=-0.00
+  D0(1)=-1.0000e+00  D0(-1)=5.7881e+00  wind(D0)=-1.00
+  Phi(1)=1.0050  Phi(-1)=-5.8170  interior real-axis crossings at omega=[]
+  Phi at interior crossings: []
+  max_omega |D0/D1| = 5.817  min|D1|=9.95e-01
+  wind(D0+phi*D1) at phi=0.900: -1.00
+  wind(D0+phi*D1) at phi=1.500: 0.00
+  wind(D0+phi*D1) at phi=3.000: 0.00
+  wind(D0+phi*D1) at phi=3.000: 0.00
+  wind(D0+phi*D1) at phi=10.000: -0.00
+  wind(D0+phi*D1) at phi=100.000: 0.00
+  wind(D0+phi*D1) at phi=400.000: 0.00
+  wind(D0+phi*D1) at phi=1000.000: 0.00
+### exit 0 17:29:43

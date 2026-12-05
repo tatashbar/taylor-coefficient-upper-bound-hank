@@ -1,0 +1,13 @@
+### 17:35:19 env T=600 L=250 python3 affine.py one 0.1
+model=one args=['0.1'] beta=0.9822
+  affine check rel err at phi=40: 2.3e-15
+  D1(1)=-6.1829e+01  D1(-1)=2.3971e-03  wind(D1)=1.00
+  D0(1)=6.2133e+01  D0(-1)=-4.2523e-01  wind(D0)=-1.00
+  Phi(1)=1.0049  Phi(-1)=177.3936  interior real-axis crossings at omega=['1.968', '1.982', '1.987', '3.129', '3.140']
+  Phi at interior crossings: ['-27.084@1.968', '-29.360@1.982', '-28.506@1.987', '129.773@3.129', '174.351@3.140']
+  max_omega |D0/D1| = 177.394  min|D1|=2.40e-03
+  wind(D0+phi*D1) at phi=0.900: -1.00
+  wind(D0+phi*D1) at phi=1.500: 0.00
+  wind(D0+phi*D1) at phi=89.199: -0.00
+  wind(D0+phi*D1) at phi=1000.000: 1.00
+### exit 0 17:36:22

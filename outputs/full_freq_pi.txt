@@ -1,0 +1,6 @@
+### 17:28:03 python3 full_freq_pi.py 5.6
+B=5.6 beta=0.9822 A=5.600 C=1.000 Cu=0.899 uncon share of tax=0.914 E_u=0.481
+  a_r(-1) household+fiscal = -0.0303; deterministic-Euler formula = -0.1284; c_r(-1) = 0.0261
+  identity check: -(E + c_r(-1))/(1+R) with aggregate E = A - B = -0.000: -0.0130
+  identity with labor income: -(E + c_r(-1) - w*NE_r(-1))/(1+R) = -0.0306; w*NE_r(-1) = -0.0352
+### exit 0 17:28:50

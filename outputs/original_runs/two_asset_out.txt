@@ -1,0 +1,9 @@
+ss beta 0.9726151953516993 unknowns ['r', 'w', 'Y'] targets ['asset_mkt', 'fisher', 'wnkpc'] T 300
+kp=0.1 phi 0.95 smin,smax (np.float64(0.0009694612158866003), np.float64(1454.886343383266)) 1.8
+kp=0.1 phi 1.05 smin,smax (np.float64(0.1040846398216548), np.float64(1454.8788772168996)) 2.5
+kp=0.1 phi 1.5 smin,smax (np.float64(0.09598171853818581), np.float64(1455.209431743471)) 3.2
+kp=0.1 kw=0.1: determinate at phi=400.0
+kp=0.5 kw=0.1: determinate at phi=400.0
+kp=0.1 kw=0.5: determinate at phi=400.0
+kp=0.5 kw=0.5: determinate at phi=400.0
+kp=0.02 kw=0.1: determinate at phi=400.0

@@ -1,0 +1,21 @@
+### 17:27:18 python3 taylor.py
+A=1.665 C=1.004 beta=0.9800 aY(1)=1.665 ar(1)=243.804 wind(aY)=0 wind(ar)=1
+sufficient condition: min Im[(1-beta/z) aY/ar] on (0,pi) = -1.0124274071923691  max = 0.29405036532789647
+kappa=0.0062: ARS threshold 0.9780; numerical determinacy region phi > 0.980 (contiguous above: True); z=-1 crossing at phi=182.483; winds seen [np.int64(-1), np.int64(0)]
+kappa=0.02: ARS threshold 0.9932; numerical determinacy region phi > 1.000 (contiguous above: True); z=-1 crossing at phi=55.880; winds seen [np.int64(-1), np.int64(0)]
+kappa=0.05: ARS threshold 0.9973; numerical determinacy region phi > 1.000 (contiguous above: True); z=-1 crossing at phi=21.752; winds seen [np.int64(-1), np.int64(0)]
+kappa=0.1: ARS threshold 0.9986; numerical determinacy region phi > 1.000 (contiguous above: True); z=-1 crossing at phi=10.376; winds seen [np.int64(-1), np.int64(0)]
+kappa=0.5: ARS threshold 0.9997; numerical determinacy region phi > 1.000 (contiguous above: False); z=-1 crossing at phi=1.275; winds seen [np.int64(-1), np.int64(0), np.int64(1)]
+wind(a_post) = 0
+kappa=0.5 phi=1.2: two smallest singular values 1.24e-02 1.27e-02
+kappa=0.5 phi=2.0: two smallest singular values 1.30e-14 1.18e-01
+kappa=0.5 phi=0.9: two smallest singular values 3.86e-16 6.12e-02
+kappa=0.05 phi=1.5: two smallest singular values 3.30e-01 3.30e-01
+kappa=0.05 phi=0.9: two smallest singular values 1.06e-15 3.40e-01
+kappa=0.05 phi=30.0: two smallest singular values 3.07e-14 1.34e-01
+kappa values where Phi crosses the real axis off z=+-1: range of g on (0,pi): -0.4326104014502558 1.865011338569642
+positive part of that range: (np.float64(0.0004980192321657406), np.float64(1.865011338569642))
+kappa=0.5: determinate window [1.000, 1.275]; z=-1 formula gives upper edge 1.275
+kappa=0.2: determinate window [1.000, 2.000]; z=-1 formula gives upper edge 4.688
+aY(-1)= 0.37088117194543413  ar(-1)= -0.6455243576351091
+### exit 0 17:28:03
