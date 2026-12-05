@@ -2,6 +2,8 @@
 
 Tohid Atashbar. Version v1.0, 5 December 2026. Not yet peer reviewed.
 
+Archived on Zenodo: https://doi.org/10.5281/zenodo.24870325 (all versions). Version 1.0: https://doi.org/10.5281/zenodo.24870326 .
+
 ## What this is
 
 A paper (`paper/too_hawkish.pdf`, 10 pages, with its LaTeX source), the programs behind its numbers
