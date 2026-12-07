@@ -1,0 +1,4 @@
+1. counting formula: 0 disagreements and 0 violations of |wind| <= N+1 in 2000 random polynomials of degree up to 8 (largest N seen 7)
+2. kernel: largest relative error of the closed form for n <= 40: 4.6e-13; min over n <= 300 and the grid of S_n(w)/sin(w): 2.467e-08 (positive: True)
+3. summation by parts: largest relative error 4.3e-13; min of sum b_k sin(kw)/sin(w) over 500 convex null sequences: 2.467e-08 (positive: True)
+4. b = (1, 1, 0, ...): min of sin w + sin 2w on (0, pi) = -0.3690 (negative for w > 2 pi / 3)

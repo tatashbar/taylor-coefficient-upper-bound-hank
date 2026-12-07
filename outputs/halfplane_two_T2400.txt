@@ -1,0 +1,23 @@
+### 15:58:32 T=2400 L=1150 python halfplane_models.py two 0.1 0.1
+model=two args=['0.1', '0.1'] T=2400 L=1150
+  D1(1)=-7.6757e+03 D1(-1)=-8.8570e-02 Phi(1)=1.0039 Phi(-1)=-37.9911 max|Phi|=37.991
+D1: f(1)=-7.675656e+03 f(-1)=-8.856970e-02 max|f|=7.676e+03 min|f|=8.857e-02
+  sign changes of Im f on (0,pi): N=1  (grid 20001 points, zero tolerance 7.7e-06, signed interior points 19998 of 19999)
+  at w = 3.1397
+  signs of Re f at 0, crossings, pi: [-1, -1, -1]
+  smallest |Re f| at a crossing 8.881e-02;  |Im f|/|Re f| there <= 6.0e-05
+  signs of Im f on the pieces: [1, -1]
+  counting formula: wind = +0;  winding number by unwrapping the argument: +0.00;  agree: True
+  D1 on the 2,001-point grid of affine.py: f(1)=-7.675656e+03 f(-1)=-8.856970e-02 max|f|=7.676e+03 min|f|=8.857e-02
+    sign changes of Im f on (0,pi): N=1  (grid 2001 points, zero tolerance 7.7e-06, signed interior points 1999 of 1999)
+    at w = 3.1400
+    signs of Re f at 0, crossings, pi: [-1, -1, -1]
+    smallest |Re f| at a crossing 8.876e-02;  |Im f|/|Re f| there <= 5.4e-04
+    signs of Im f on the pieces: [1, -1]
+    counting formula: wind = +0;  winding number by unwrapping the argument: +0.00;  agree: True
+  largest imaginary part of a Fourier coefficient of D1 (should be rounding): 4.6e-15
+  b_k = d_k - d_{-k} for D1: b_1..b_5 = 1.5464e+00, 2.7868e+00, 3.9526e+00, 5.0406e+00, 6.0556e+00; b at k=10,50,100,200: 1.018e+01, 1.650e+01, 1.018e+01, 2.256e+00
+    sign of b_k: 1711 positive, 1739 negative of 3450; second differences negative at 668 indices (first ones: [np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9), np.int64(10)])
+    convex and tending to zero (sufficient condition of Lemma 2): False
+    first-lag dominance |b_1| - sum_k>=2 k|b_k| = -2.0690e+05  (holds: False)
+### exit 0 16:01:28

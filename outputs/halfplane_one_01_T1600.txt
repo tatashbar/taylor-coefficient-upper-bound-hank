@@ -1,0 +1,17 @@
+### 15:59:03 T=1600 L=750 python halfplane_models.py one 0.1
+model=one args=['0.1'] T=1600 L=750
+  D1(1)=-6.1854e+01 D1(-1)=2.8355e-03 Phi(1)=1.0049 Phi(-1)=150.0738 max|Phi|=150.074
+D1: f(1)=-6.185443e+01 f(-1)=2.835482e-03 max|f|=6.185e+01 min|f|=2.835e-03
+  sign changes of Im f on (0,pi): N=0  (grid 20001 points, zero tolerance 6.2e-08, signed interior points 19999 of 19999)
+  signs of Im f on the pieces: [-1]
+  half-plane test: wind = +1;  winding number by unwrapping the argument: +1.00;  agree: True
+  D1 on the 2,001-point grid of affine.py: f(1)=-6.185443e+01 f(-1)=2.835482e-03 max|f|=6.185e+01 min|f|=2.835e-03
+    sign changes of Im f on (0,pi): N=0  (grid 2001 points, zero tolerance 6.2e-08, signed interior points 1999 of 1999)
+    signs of Im f on the pieces: [-1]
+    half-plane test: wind = +1;  winding number by unwrapping the argument: +1.00;  agree: True
+  largest imaginary part of a Fourier coefficient of D1 (should be rounding): 6.9e-17
+  b_k = d_k - d_{-k} for D1: b_1..b_5 = -5.7653e-02, -7.1256e-02, -8.4002e-02, -9.5461e-02, -1.0579e-01; b at k=10,50,100,200: -1.437e-01, -1.390e-01, -5.012e-02, -3.345e-03
+    sign of b_k: 872 positive, 1378 negative of 2250; second differences negative at 696 indices (first ones: [np.int64(54), np.int64(55), np.int64(56), np.int64(57), np.int64(58), np.int64(59), np.int64(60), np.int64(61), np.int64(62), np.int64(63)])
+    convex and tending to zero (sufficient condition of Lemma 2): False
+    first-lag dominance |b_1| - sum_k>=2 k|b_k| = -7.7901e+02  (holds: False)
+### exit 0 15:59:59

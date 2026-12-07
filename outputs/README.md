@@ -20,14 +20,14 @@ few gigabytes of memory.
 | `affine_two_T2400.txt` | `T=2400 L=1150 SWEEP=3,10,40,100,1000 python3 affine.py two 0.1 0.1` | two-asset model at a longer truncation |
 | `two_asset_grid.txt` | `python3 two_asset_grid.py 0.1 0.1` | two-asset singular values at horizons 200, 400, 800 |
 
-## Canonical household block and Propositions 4 and 5
+## Canonical household block and Propositions 5 and 6
 
 | Output file | Command | What it gives |
 |---|---|---|
 | `taylor.txt` | `python3 taylor.py` | bounds from the symbols (1.275, 10.38, 21.8, 182), the scan at slope 0.5, singular values |
-| `freq_pi.txt` | `python3 freq_pi.py` | Proposition 5 against computed values over 18 calibrations |
+| `freq_pi.txt` | `python3 freq_pi.py` | Proposition 6 against computed values over 18 calibrations |
 | `closed_form_check.txt` | `python3 closed_form_check.py` | the closed form: 10.33 at slope 0.1 |
-| `full_freq_pi.txt` | `python3 full_freq_pi.py 5.6` | Propositions 4 and 5 in the one-asset model with endogenous hours |
+| `full_freq_pi.txt` | `python3 full_freq_pi.py 5.6` | Propositions 5 and 6 in the one-asset model with endogenous hours |
 | `debt_rule_check.txt` | `python3 debt_rule_check.py` | the fiscal rule of Corollary 2: no upper bound |
 
 ## Table 2
@@ -58,6 +58,28 @@ need starting guesses for the steady state:
 used to find the starting guesses (`cont_*.txt`, from `ss_try.py`), the list of calibrations tried
 (`map_args.txt`), the first run of the recalibrations (`map_out.txt`, `map_test.txt`) and an early scan
 (`two_asset_out.txt`). Calibrations in which most wealth is liquid bonds did not solve.
+
+## Table 3 and the count of Proposition 3 (new in version 1.1)
+
+`sh run_halfplane.sh` runs every `halfplane_models.py` command below, in three parallel streams (about a
+quarter of an hour in all). Each `halfplane_*.txt` file from it starts with its command. Each of these runs also
+saves `symbols_*.npz`: the frequencies and the values of `D0` and `D1` at 20,001 points of the upper half
+circle, from which the count can be made again without the toolkit. The truncations are `T=600 L=250`,
+`T=1600 L=750`, `T=2400 L=1150` and `T=3200 L=1550`. The saved files are those of the second run.
+
+| Output file | Command | What it gives |
+|---|---|---|
+| `halfplane_rank_05_T1600.txt`, `halfplane_rank_05_T2400.txt` | `T=1600 L=750 python halfplane_models.py rank 0.5` (and `T=2400 L=1150`) | representative agent: `D1` is the constant 0.995 |
+| `halfplane_one_05_T600.txt`, `_T1600`, `_T2400`, `_T3200` | `T=.. L=.. python halfplane_models.py one 0.5` | one-asset model, slope 0.5: 3, 0, 0, 0 sign changes; winding number +1 |
+| `halfplane_one_01_T600.txt`, `_T1600`, `_T3200` | `T=.. L=.. python halfplane_models.py one 0.1` | one-asset model, slope 0.1: 3, 0, 0 sign changes; winding number +1 |
+| `halfplane_two_T600.txt`, `_T1600`, `_T2400` | `T=.. L=.. python halfplane_models.py two 0.1 0.1` | two-asset model: 155, 11, 1 sign changes; winding number 0 at the two longer truncations |
+| `halfplane_cf_base_T1600.txt`, `_T2400` | `T=.. L=.. python halfplane_models.py cf base` | the two-asset model again, built as in `two_asset_cf.py` |
+| `halfplane_cf_float_T1600.txt`, `_T2400` | `T=.. L=.. python halfplane_models.py cf float` | equity value fixed: 2 sign changes, winding number +1; bound 2.491 at `T=2400` |
+| `halfplane_cf_notax_T1600.txt`, `_T2400` | `T=.. L=.. python halfplane_models.py cf notax` | taxes fixed: 9 and 1 sign changes, winding number +1; bound 16.25 at `T=2400` |
+| `halfplane_cf_both_T1600.txt`, `_T2400` | `T=.. L=.. python halfplane_models.py cf both` | both fixed: 2 sign changes, winding number +1; bound 1.715 at `T=2400` |
+| `halfplane_canonical_T800_K250.txt`, `_T800_K300`, `_T1600_K750`, `_T2400_K1150` | `python halfplane_canonical.py T K` | household block: `a_r`, `D1` and the debt-rule numerator |
+| `b_shape_T1600_K750.txt` | `python b_shape.py 1600 750` | where the condition of Lemma 2 fails in the household block |
+| `check_lemmas.txt` | `python check_lemmas.py` | the formulas of Proposition 3 and Lemma 2 on random examples |
 
 ## Programs not tied to a number in the paper
 
