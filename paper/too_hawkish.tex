@@ -324,11 +324,13 @@ system was used to derive and check the proofs, to write the programs, to run th
 the text. The author is responsible for the content and for any errors. The results have not yet been peer
 reviewed.
 
-Status of the claims. The statements and proofs of Section~3 were derived again in a separate AI-assisted
+\textbf{Status of the claims:} The statements and proofs of Section~3 were derived again in a separate AI-assisted
 reading. It found no error in a formula. It asked for assumptions to be stated in full and for wording that
 claimed more than is proved to be narrowed, and those changes were made in version 1.0. Every number of version 1.0 in the tables and in the text was recomputed in a second, separate run of the programs, with longer truncations where convergence was in doubt. The second run reproduced the first, except that two bounds that had been computed with too short a truncation were corrected. The programs were read line by line but were not rewritten independently.
-Version 1.1 answers a reader's remark that the sign test decides only one direction: equal signs give an even winding number, which need not be zero, and the summaries of the sign test in version 1.0 said more than was proved. It adds Proposition~\ref{prop:count}, which decides both cases from the signs of the symbol at the frequencies where it is real, Lemma~\ref{lem:convex}, the mirror case of Corollary~\ref{cor:canonical}, and Table~\ref{tab:count}, and it narrows those summaries. The formulas of the new statements were also checked numerically on random examples. The new statements and proofs were then read again in a separate AI-assisted reading. It found no error in a formula; it completed one step in the proof of Lemma~\ref{lem:convex} (the convergence of the series) and stated the bound of Proposition~\ref{prop:where}(2) in general form. The numbers of Table~\ref{tab:count} were recomputed in a second run of the new programs, and the counts were made again on the saved symbols with a separate program; both agree with the first run.
-The following limits should be kept in mind. The winding-number criterion is that of ARS and is used, not
+
+\textbf{Version 1.1:} This version answers a reader's remark that the sign test decides only one direction: equal signs give an even winding number, which need not be zero, and the summaries of the sign test in version 1.0 said more than was proved. It adds Proposition~\ref{prop:count}, which decides both cases from the signs of the symbol at the frequencies where it is real, Lemma~\ref{lem:convex}, the mirror case of Corollary~\ref{cor:canonical}, and Table~\ref{tab:count}, and it narrows those summaries. The formulas of the new statements were also checked numerically on random examples. The new statements and proofs were then read again in a separate AI-assisted reading. It found no error in a formula; it completed one step in the proof of Lemma~\ref{lem:convex} (the convergence of the series) and stated the bound of Proposition~\ref{prop:where}(2) in general form. The numbers of Table~\ref{tab:count} were recomputed in a second run of the new programs, and the counts were made again on the saved symbols with a separate program; both agree with the first run.
+
+\textbf{Limits:} The winding-number criterion is that of ARS and is used, not
 proved again; the analysis is local, around the steady state. Proposition~\ref{prop:euler} is proved for savers
 without income risk and with fixed hours; with income risk it is an approximation that was checked only
 numerically, and with endogenous hours it has the right sign but the wrong size. Proposition~\ref{prop:reval}
@@ -344,7 +346,7 @@ the models was found to imply the half-plane property. For the recalibrated two-
 holdings the sign test and the count are undecided, and the absence of a bound is established only up to
 $\phi=1{,}000$. The models are example models at their default calibrations, not estimated models.
 
-Changes from version 1.0. The new Proposition~\ref{prop:count} (half-plane test, count of real crossings, ray
+\textbf{Changes from version 1.0:} The new Proposition~\ref{prop:count} (half-plane test, count of real crossings, ray
 test) and Lemma~\ref{lem:convex} (convex coefficients) are added, so Propositions 3 to 6 of version 1.0 are now
 Propositions~\ref{prop:where} to~\ref{prop:reval}. Corollary~\ref{cor:canonical} now states that $\wind
 D_1=\wind a_r$, covers both cases $a_r(1)a_r(-1)<0$, including the mirror case $a_r(1)<0<a_r(-1)$ in which the
